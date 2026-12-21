@@ -1,0 +1,20 @@
+{
+  "request_id": "req_edge_1",
+  "user": {
+    "match_key": "mk_edge",
+    "geo": "GB",
+    "device": "mobile"
+  },
+  "inventory": {
+    "slot_id": "slot_home_1",
+    "publisher_id": "pub_daily",
+    "placement": "home_feed",
+    "brand_safety_flags": [],
+    "viewability": 0.66
+  },
+  "campaign_id": "camp_brand_awareness",
+  "bid_cpm": 2.0,
+  "floor_cpm": 1.0,
+  "scores": {"quality": 0.51, "relevance": 0.2},
+  "allow_model_fallback": true
+}

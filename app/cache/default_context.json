@@ -1,0 +1,24 @@
+{
+  "users": {
+    "mk_alice": {
+      "segments": ["sports", "returning"],
+      "frequency": {"camp_brand_awareness": 1, "camp_log_only": 0},
+      "quality": {"camp_brand_awareness": 0.82}
+    },
+    "mk_capped": {
+      "segments": ["sports"],
+      "frequency": {"camp_brand_awareness": 5},
+      "quality": {"camp_brand_awareness": 0.77}
+    },
+    "mk_edge": {
+      "segments": ["news"],
+      "frequency": {"camp_brand_awareness": 0},
+      "quality": {"camp_brand_awareness": 0.51}
+    }
+  },
+  "inventory": {
+    "slot_home_1": {"brand_safety_flags": [], "viewability": 0.78},
+    "slot_unsafe_1": {"brand_safety_flags": ["violence"], "viewability": 0.71},
+    "slot_low_view": {"brand_safety_flags": [], "viewability": 0.22}
+  }
+}
