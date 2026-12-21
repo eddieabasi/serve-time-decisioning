@@ -61,19 +61,19 @@ curl -s http://127.0.0.1:8080/decide \
 ```json
 {
   "request_id": "req_eligible_1",
-  "decision": "variant",
+  "decision": "bid_adjust",
   "serve": true,
-  "variant_id": "v_offer",
+  "variant_id": "v_control",
   "bid_adjustment": 1.1,
   "adjusted_bid_cpm": 2.64,
-  "reason_codes": ["VARIANT_SELECTED", "BID_ADJUSTED", "SERVE_OK"],
-  "latency_ms": 0.2,
+  "reason_codes": ["BID_ADJUSTED", "SERVE_OK"],
+  "latency_ms": 0.259,
   "model_used": false,
   "rule_version": "2026-12-21.1"
 }
 ```
 
-`variant_id` depends on the sticky hash, so a given match key always receives the same eligible variant. `decision` is `bid_adjust` when the default variant wins and the bid multiplier is not 1.0.
+`variant_id` depends on the sticky hash, so a given match key always receives the same eligible variant. For `mk_alice` on `camp_brand_awareness`, that hash selects `v_control`. `decision` is `bid_adjust` when the default variant wins and the bid multiplier is not 1.0. A non-default variant returns `decision: "variant"` and includes `VARIANT_SELECTED`.
 
 ## Local setup
 
