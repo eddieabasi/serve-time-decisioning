@@ -1,0 +1,20 @@
+{
+  "request_id": "req_floor_1",
+  "user": {
+    "match_key": "mk_alice",
+    "geo": "US",
+    "device": "desktop"
+  },
+  "inventory": {
+    "slot_id": "slot_home_1",
+    "publisher_id": "pub_daily",
+    "placement": "home_feed",
+    "brand_safety_flags": [],
+    "viewability": 0.8
+  },
+  "campaign_id": "camp_brand_awareness",
+  "bid_cpm": 0.8,
+  "floor_cpm": 1.1,
+  "scores": {"quality": 0.9, "relevance": 0.8},
+  "allow_model_fallback": false
+}

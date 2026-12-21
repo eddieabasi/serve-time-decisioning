@@ -1,0 +1,83 @@
+{
+  "version": "2026-12-21.1",
+  "campaigns": {
+    "camp_brand_awareness": {
+      "active": true,
+      "mode": "serve",
+      "advertiser_id": "adv_acme",
+      "blocked_brand_safety": ["violence", "adult", "hate", "weapons"],
+      "allowed_geos": ["NG", "US", "GB"],
+      "allowed_devices": ["mobile", "desktop", "ctv"],
+      "frequency_cap": 5,
+      "quality_threshold": 0.5,
+      "edge_band_width": 0.04,
+      "min_viewability": 0.4,
+      "budget_remaining": true,
+      "default_variant": "v_control",
+      "variants": [
+        {"id": "v_control", "weight": 40, "min_relevance": 0.0},
+        {"id": "v_offer", "weight": 60, "min_relevance": 0.6}
+      ],
+      "bid_adjustment": {
+        "boost_if_quality_gte": 0.8,
+        "boost_multiplier": 1.1,
+        "shade_if_quality_lt": 0.55,
+        "shade_multiplier": 0.92
+      }
+    },
+    "camp_log_only": {
+      "active": true,
+      "mode": "log_only",
+      "advertiser_id": "adv_acme",
+      "blocked_brand_safety": ["violence", "adult", "hate"],
+      "allowed_geos": ["NG", "US", "GB"],
+      "allowed_devices": ["mobile", "desktop"],
+      "frequency_cap": 8,
+      "quality_threshold": 0.4,
+      "edge_band_width": 0.03,
+      "min_viewability": null,
+      "budget_remaining": true,
+      "default_variant": "v_shadow",
+      "variants": [
+        {"id": "v_shadow", "weight": 100, "min_relevance": 0.0}
+      ],
+      "bid_adjustment": null
+    },
+    "camp_paused": {
+      "active": false,
+      "mode": "serve",
+      "advertiser_id": "adv_paused",
+      "blocked_brand_safety": ["adult"],
+      "allowed_geos": [],
+      "allowed_devices": [],
+      "frequency_cap": 3,
+      "quality_threshold": 0.5,
+      "edge_band_width": 0.04,
+      "min_viewability": null,
+      "budget_remaining": true,
+      "default_variant": "v_paused",
+      "variants": [
+        {"id": "v_paused", "weight": 100, "min_relevance": 0.0}
+      ],
+      "bid_adjustment": null
+    },
+    "camp_exhausted": {
+      "active": true,
+      "mode": "serve",
+      "advertiser_id": "adv_exhausted",
+      "blocked_brand_safety": ["adult"],
+      "allowed_geos": [],
+      "allowed_devices": [],
+      "frequency_cap": null,
+      "quality_threshold": 0.3,
+      "edge_band_width": 0.02,
+      "min_viewability": null,
+      "budget_remaining": false,
+      "default_variant": "v_exhausted",
+      "variants": [
+        {"id": "v_exhausted", "weight": 100, "min_relevance": 0.0}
+      ],
+      "bid_adjustment": null
+    }
+  }
+}
